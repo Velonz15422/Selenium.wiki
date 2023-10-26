@@ -1,3 +1,9 @@
+Buscamos la extensión para nuestro navegador
+
+![image](https://github.com/Velonz15422/Selenium/assets/100810147/382184d0-9b02-476e-ab80-47f139630454)
+
+Luego abrimos la extensión
+
 ![image](https://github.com/Velonz15422/Selenium/assets/100810147/7cf75c2e-5708-475b-bcb7-d7846d57552f)
 
 Luego de abrir Selenium creamos un nuevo proyecto
